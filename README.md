@@ -35,7 +35,7 @@ Free Git and GitHub notes with diagrams, worked examples and practice, from **Sa
 
 ## Run it
 
-Open `https://yashavanthk-dev.github.io/Learn_Git_and_GitHub/` in any browser. No installation or build step is needed.
+Open [Open the Learn Git and GitHub website](https://yashavanthk-dev.github.io/Learn_Git_and_GitHub/) in any browser. No installation or build step is needed.
 
 ## Author
 
