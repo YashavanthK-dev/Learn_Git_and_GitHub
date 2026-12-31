@@ -35,13 +35,7 @@ Free Git and GitHub notes with diagrams, worked examples and practice, from **Sa
 
 ## Run it
 
-Open `index.html` in any browser. No installation or build step is needed.
-
-## Publish with GitHub Pages
-
-1. Open the repository **Settings**, then **Pages**.
-2. Under **Source**, choose **Deploy from a branch**.
-3. Select `main` and `/ (root)`, then **Save**.
+Open `https://yashavanthk-dev.github.io/Learn_Git_and_GitHub/` in any browser. No installation or build step is needed.
 
 ## Author
 
